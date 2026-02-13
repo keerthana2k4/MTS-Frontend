@@ -1,0 +1,13 @@
+<div class = "home-container">
+    <h1>Account Information</h1>
+    <div class="btn-grp">
+        <a *ngIf="accountId" [routerLink]="['/getDetails', accountId]" class="btn btn-warning">GET DETAILS</a>
+        <br>
+        <a *ngIf="accountId" [routerLink]="['/balance', accountId]" class="btn btn-primary">GET BALANCE</a>
+        <br>
+        <a *ngIf="accountId" [routerLink]="['/transfer', accountId]" class="btn btn-primary">TRANSFER MONEY</a>
+        <br>
+        <a *ngIf="accountId" [routerLink]="['/history', accountId]" class="btn btn-primary">TRANSACTION HISTORY</a>
+
+    </div>
+</div>

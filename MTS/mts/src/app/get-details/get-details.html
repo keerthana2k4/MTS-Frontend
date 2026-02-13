@@ -1,0 +1,32 @@
+<h1 class="title">Account Details</h1>
+
+<div class="container">
+    <div *ngIf="errorresp.errorCode" class="error-message">
+        <h3>Error: {{errorresp.errorCode}}</h3>
+        <p>{{ errorresp.message }}</p>
+    </div>
+
+    <table class="custom-table" *ngIf="!errorresp.errorCode && details">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>NAME</th>
+                <th>BALANCE</th>
+                <th>STATUS</th>
+                <th>VERSION</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngIf="details">
+                <td>{{ details.id }}</td>
+                <td>{{ details.holderName }}</td>
+                <td>{{ details.balance }}</td>
+                <td>{{ details.status }}</td>
+                <td>{{ details.version }}</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Back Button -->
+    <button *ngIf="showBackButton" (click)="navigate()">Back to Home</button>
+</div>

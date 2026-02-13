@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../../../../../node_modules/rxjs/dist/cjs/internal/observable/throwError.js"],
+  "sourcesContent": ["\"use strict\";\nObject.defineProperty(exports, \"__esModule\", { value: true });\nexports.throwError = void 0;\nvar Observable_1 = require(\"../Observable\");\nvar isFunction_1 = require(\"../util/isFunction\");\nfunction throwError(errorOrErrorFactory, scheduler) {\n    var errorFactory = isFunction_1.isFunction(errorOrErrorFactory) ? errorOrErrorFactory : function () { return errorOrErrorFactory; };\n    var init = function (subscriber) { return subscriber.error(errorFactory()); };\n    return new Observable_1.Observable(scheduler ? function (subscriber) { return scheduler.schedule(init, 0, subscriber); } : init);\n}\nexports.throwError = throwError;\n"],
+  "mappings": ";;;;;;;;;;AAAA;AAAA;AACA,WAAO,eAAe,SAAS,cAAc,EAAE,OAAO,KAAK,CAAC;AAC5D,YAAQ,aAAa;AACrB,QAAI,eAAe;AACnB,QAAI,eAAe;AACnB,aAAS,WAAW,qBAAqB,WAAW;AAChD,UAAI,eAAe,aAAa,WAAW,mBAAmB,IAAI,sBAAsB,WAAY;AAAE,eAAO;AAAA,MAAqB;AAClI,UAAI,OAAO,SAAU,YAAY;AAAE,eAAO,WAAW,MAAM,aAAa,CAAC;AAAA,MAAG;AAC5E,aAAO,IAAI,aAAa,WAAW,YAAY,SAAU,YAAY;AAAE,eAAO,UAAU,SAAS,MAAM,GAAG,UAAU;AAAA,MAAG,IAAI,IAAI;AAAA,IACnI;AACA,YAAQ,aAAa;AAAA;AAAA;",
+  "names": []
+}
