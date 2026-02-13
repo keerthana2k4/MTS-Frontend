@@ -1,18 +1,20 @@
 <div class="get-balance-container">
   
-  <div *ngIf="errorresp.errorCode" class="error-message">
-    <h3>Error:{{errorresp.errorCode}}</h3>
+  <!-- Error Message Section -->
+  <div *ngIf="errorresp.errorCode" class="error-message alert alert-danger">
+    <h3>Error: {{errorresp.errorCode}}</h3>
     <p>{{ errorresp.message }}</p>
   </div>
 
-  
+  <!-- Balance Display Section -->
   <div *ngIf="!errorresp.errorCode && balance !== 0" class="balance">
     <h3>Your Balance:</h3>
+    <br>
     <p>{{ balance | currency }}</p>
   </div>
 
-  
+  <!-- Back Button -->
   <div *ngIf="showBackButton" class="back-button">
-    <button (click)="navigate()">Back</button>
+    <button (click)="navigate()" class="btn btn-outline-secondary">Back to Home</button>
   </div>
 </div>

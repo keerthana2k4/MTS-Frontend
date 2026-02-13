@@ -27,7 +27,7 @@ export class Transfer {
   
   isSuccess: any = null;
   statusMessage: any = null;
-  showBackButton: boolean = false;
+  showBackButton: boolean = true;
  
   transferreq: Transferrequest = {
     fromId: 0,

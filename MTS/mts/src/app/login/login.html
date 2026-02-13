@@ -1,27 +1,54 @@
-<div id="login-box">
-  <h2>Login Here</h2>
-  <div style="color: red" *ngIf="error">{{ error }}</div>
-  <form name="loginForm" (submit)="doLogin()">
-    <table>
-      <thead>
-        <tr>
-          <th>User:</th>
-          <th>Password:</th>
-        </tr>
-      </thead>
-      <tbody> <!-- tbody should wrap the table rows -->
-        <tr>
-          <td><input type="text" name="username" [(ngModel)]="username" placeholder="Enter Username" /></td>
-        </tr>
-        <tr>
-          <td><input type="password" name="password" [(ngModel)]="password" placeholder="Enter Password" /></td>
-        </tr>
-      </tbody>
-      <tfoot>
-        <tr>
-          <td colspan="2"><input name="submit" type="submit" value="Login" /></td>
-        </tr>
-      </tfoot>
-    </table>
-  </form>
+<div class="login-wrapper d-flex align-items-center justify-content-center">
+  <div class="card login-card shadow-lg">
+
+    <div class="card-header text-white text-center py-3">
+      <h2 class="mb-0">Welcome Back</h2>
+      <br>
+      <p class="small mb-0 opacity-75">Please login to continue</p>
+    </div>
+
+    <div class="card-body">
+
+      <!-- Error -->
+      <div *ngIf="error" class="alert alert-danger text-center">
+        {{ error }}
+      </div>
+
+      <!-- Login Form -->
+      <form (submit)="doLogin()">
+
+        <!-- Username -->
+        <div class="mb-4">   <!-- Increased spacing here -->
+          <label for="username" class="form-label">Username</label>
+          <input 
+            type="text" 
+            id="username" 
+            name="username"
+            [(ngModel)]="username"
+            class="form-control"
+            placeholder="Enter Username"
+            required />
+        </div>
+
+        <!-- Password -->
+        <div class="mb-4">  <!-- Also spaced properly -->
+          <label for="password" class="form-label">Password</label>
+          <input 
+            type="password" 
+            id="password" 
+            name="password"
+            [(ngModel)]="password"
+            class="form-control"
+            placeholder="Enter Password"
+            required />
+        </div>
+
+        <div class="d-grid">
+          <button class="btn btn-login" type="submit">Login</button>
+        </div>
+
+      </form>
+    </div>
+
+  </div>
 </div>

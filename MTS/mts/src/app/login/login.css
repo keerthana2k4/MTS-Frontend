@@ -1,0 +1,58 @@
+/* Full page centering */
+.login-wrapper {
+  height: 100vh;                       /* Full height screen */
+  display: flex;
+  justify-content: center;             /* Horizontal center */
+  align-items: center;                 /* Vertical center */
+  background: linear-gradient(135deg, #4A90E2, #50C9C3);
+  padding: 20px;
+}
+
+/* Login Card */
+.login-card {
+  width: 100%;
+  max-width: 380px;
+  border-radius: 15px;
+  background: #ffffff;
+  padding: 20px;
+}
+
+/* Input style */
+.form-control {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ced4da;
+  font-size: 15px;
+}
+
+/* Highlight on focus */
+.form-control:focus {
+  border-color: #4A90E2;
+  box-shadow: 0 0 5px rgba(74, 144, 226, 0.4);
+}
+
+/* Better spacing between fields */
+.mb-4 {
+  margin-bottom: 1.5rem !important;   /* Increased spacing */
+}
+
+/* Login button */
+.btn-login {
+  background: #4A90E2;
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.btn-login:hover {
+  background: #3a7acb;
+}
+
+.card-header{
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+}

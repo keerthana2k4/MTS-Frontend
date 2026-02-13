@@ -22,9 +22,9 @@ import { History } from './history/history';
     App,
     GetDetails,
     GetBalance,
-    Accountinfo,
     Login,
     Transfer,
+     Accountinfo,
     History,
     //Login
   ],
